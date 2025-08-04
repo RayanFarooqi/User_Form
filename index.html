@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Form</title>
+</head>
+
+<body>
+    <h1 id="userWelcome"></h1>
+    <div id="signupformContainer">
+
+        <div id="header">
+            <h1>Sign Up</h1>
+
+        </div>
+
+        <div id="signupInputContainer">
+            <input type="text" id="usernameInput" placeholder="Username" onchange="checkUsernameValidation()">
+            <div class="errorBox" id="usernameErrorBox"></div>
+            <br><br>
+
+            <input type="email" id="emailInput" placeholder="Email" onchange="checkEmailValidation()">
+            <div class="errorBox" id="emailErrorBox"></div>
+            <br><br>
+
+            <input type="password" id="passwordInput" placeholder="Password" onchange="checkPasswordValidation()">
+            <div class="errorBox" id="passwordErrorBox"></div>
+            <br><br>
+
+            <input type="password" id="confirmPasswordInput" placeholder="Confirm Password" onchange="confirmPasswordMatch()">
+            <div class="errorBox" id="confirmPasswordErrorBox"></div>
+            <br><br>
+
+            <button id="signupBtn-1" onclick="registerUser()">Sign Up</button>
+        </div>
+
+        <button id="loginBtn-2" onclick="switchToLoginForm()">Login</button>
+
+    </div>
+
+    <div id="loginformContainer">
+
+        <div id="header">
+            <h1>Login</h1>
+
+        </div><br><br>
+
+        <div id="loginInputContainer">
+
+            <input type="email" id="l-emailInput" placeholder="Email">
+            
+            <br><br>
+
+            <input type="password" id="l-passwordInput" placeholder="Password">
+            <div class="errorBox" id="l-ErrorBox"></div>
+            <br><br>
+
+            <button id="loginBtn-1" onclick="checkLoginInfo()">Login</button>
+        </div>
+
+        <button id="signupBtn-2" onclick="switchToSignupForm()">Sign Up</button>
+
+    </div>
+
+
+    <script src="script.js"></script>
+</body>
+
+</html>
